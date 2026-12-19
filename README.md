@@ -155,7 +155,7 @@ Codex should act as a mentor, providing incremental exercises, explanations, hin
 
 This is an approximate schedule at four hours per study day. GPU-intensive experiments may require cloud compute.
 
-## Final capstone
+## Final Project
 
 Combine the labs into a secure, tool-using AI assistant with grounded retrieval, persistent memory, model routing, caching, bounded execution, evaluation and observability. Demonstrate the system with reproducible benchmarks and documented failure scenarios.
 
